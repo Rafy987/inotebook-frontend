@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/inotebook-frontend/static/css/main.dfc2c3bd.css",
+    "main.js": "/inotebook-frontend/static/js/main.3fc3d678.js",
+    "index.html": "/inotebook-frontend/index.html",
+    "main.dfc2c3bd.css.map": "/inotebook-frontend/static/css/main.dfc2c3bd.css.map",
+    "main.3fc3d678.js.map": "/inotebook-frontend/static/js/main.3fc3d678.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dfc2c3bd.css",
+    "static/js/main.3fc3d678.js"
+  ]
+}
